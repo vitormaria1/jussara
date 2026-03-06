@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>J.U.S.S.A.R.A - Prazer eu sou seu contador</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-labelledby="assistant-title">
+      <header class="hero">
+        <p class="office-name">Prazer eu sou seu contador</p>
+        <h1 id="assistant-title">J.U.S.S.A.R.A</h1>
+        <p class="subtitle">
+          Sua assistente virtual especializada em contabilidade para apoiar clientes com agilidade e clareza.
+        </p>
+      </header>
+
+      <section class="chat-panel" aria-label="Janela de atendimento virtual">
+        <ol id="messages" class="messages" aria-live="polite">
+          <li class="message assistant-message">
+            Olá! Eu sou a <strong>J.U.S.S.A.R.A</strong>. Posso ajudar com dúvidas sobre MEI, Simples Nacional,
+            folha de pagamento, impostos, obrigações acessórias e planejamento tributário.
+          </li>
+        </ol>
+
+        <form id="chat-form" class="chat-form" aria-label="Enviar pergunta para J.U.S.S.A.R.A">
+          <label for="user-input" class="visually-hidden">Digite sua dúvida de contabilidade</label>
+          <textarea
+            id="user-input"
+            name="user-input"
+            rows="3"
+            placeholder="Ex.: Quais impostos uma empresa do Simples precisa pagar?"
+            required
+          ></textarea>
+
+          <div class="controls">
+            <button type="button" id="voice-button" class="secondary-button" aria-pressed="false">
+              🎤 Comando de voz
+            </button>
+            <button type="submit" class="primary-button">Enviar pergunta</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
