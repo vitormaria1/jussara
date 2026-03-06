@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>J.U.S.S.A.R.A • Prazer eu sou seu contador</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <main class="app" aria-labelledby="assistant-title">
+      <header class="hero-panel">
+        <p class="office-name">Prazer eu sou seu contador</p>
+        <h1 id="assistant-title">J.U.S.S.A.R.A</h1>
+        <p class="subtitle">
+          Assistente contábil virtual com atendimento inteligente para dúvidas fiscais, trabalhistas e tributárias.
+        </p>
+
+        <div class="status-row" role="status" aria-live="polite">
+          <span class="status-dot"></span>
+          <span id="assistant-status">Sistema online • pronto para atendimento</span>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Painel da assistente virtual">
+        <aside class="side-panel" aria-label="Atalhos e ferramentas">
+          <h2>Atalhos inteligentes</h2>
+          <div class="quick-actions" id="quick-actions">
+            <button type="button" class="quick-btn" data-question="Quais impostos uma empresa no Simples Nacional paga?">
+              Simples Nacional
+            </button>
+            <button type="button" class="quick-btn" data-question="Quais são as obrigações de um MEI?">
+              Obrigações MEI
+            </button>
+            <button type="button" class="quick-btn" data-question="O que preciso enviar no eSocial da folha?">
+              Folha / eSocial
+            </button>
+            <button type="button" class="quick-btn" data-question="Como escolher o melhor regime tributário para minha empresa?">
+              Regime tributário
+            </button>
+          </div>
+
+          <div class="tool-card" aria-live="polite">
+            <h3>Calculadora rápida</h3>
+            <p>
+              Digite algo como: <strong>calcular 6% de 35000</strong> e a J.U.S.S.A.R.A retorna o valor estimado.
+            </p>
+          </div>
+
+          <button id="clear-history" type="button" class="danger-btn">Limpar histórico</button>
+        </aside>
+
+        <section class="chat-panel" aria-label="Conversa com J.U.S.S.A.R.A">
+          <ol id="messages" class="messages" aria-live="polite"></ol>
+
+          <form id="chat-form" class="chat-form" aria-label="Enviar pergunta para J.U.S.S.A.R.A">
+            <label for="user-input" class="visually-hidden">Digite sua dúvida</label>
+            <textarea
+              id="user-input"
+              name="user-input"
+              rows="3"
+              placeholder="Pergunte sobre impostos, folha, MEI, Simples..."
+              required
+            ></textarea>
+
+            <div class="controls">
+              <button type="button" id="voice-button" class="ghost-btn" aria-pressed="false">🎙️ Falar</button>
+              <button type="button" id="speak-toggle" class="ghost-btn" aria-pressed="false">🔊 Resposta por voz: Off</button>
+              <button type="submit" class="primary-btn">Enviar</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
